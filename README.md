@@ -24,7 +24,7 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 
 **Specializations:**
 - Full-stack development with React, React Native, and Spring Boot
-- AI/OCR integration and image processing && RAG
+- AI/OCR integration and image processing and RAG
 - Fintech and banking systems
 - Cloud deployment and DevOps
 
@@ -55,6 +55,7 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 ### Specialties
 ![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat&logo=google&logoColor=white)
 ![Image Processing](https://img.shields.io/badge/Image%20Processing-9C27B0?style=flat&logo=opencv&logoColor=white)
+![RAG](https://www.krasamo.com/wp-content/uploads/shutterstock_2438949157_edited-scaled.jpeg)
 
 ---
 
