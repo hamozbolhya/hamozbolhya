@@ -5,7 +5,7 @@
   </a>
 </h1>
 
-**Building scalable, user-centric applications with modern technologies. Senior engineer with 5 years of experience across fintech, banking, e-commerce, and enterprise solutions.**
+**Building scalable, user-centric applications with modern technologies. Senior engineer with 5+ years of experience across fintech, banking, e-commerce, and enterprise solutions.**
 
 <div align="center">
 
@@ -20,7 +20,7 @@
 
 ## 🎯 About Me
 
-Senior Full Stack Engineer with **4+ years** of proven expertise building production-grade web and mobile applications. Currently pursuing a **Master's in Big Data & Cloud Computing** while leading development initiatives and architecting scalable solutions.
+Senior Full Stack Engineer with **5+ years** of proven expertise building production-grade web and mobile applications. Currently pursuing a **Master's in Big Data & Cloud Computing** while leading development initiatives and architecting scalable solutions.
 
 **Specializations:**
 - Full-stack development with React, React Native, and Spring Boot
