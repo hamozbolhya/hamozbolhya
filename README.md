@@ -55,12 +55,7 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 ### Specialties
 ![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat&logo=google&logoColor=white)
 ![Image Processing](https://img.shields.io/badge/Image%20Processing-9C27B0?style=flat&logo=opencv&logoColor=white)
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9C27B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="RAG">
-  <ellipse cx="8" cy="6" rx="5" ry="2.2" />
-  <path d="M3 6v6c0 1.2 2.2 2.2 5 2.2" />
-  <path d="M3 12v6c0 1.2 2.2 2.2 5 2.2" />
-  <path d="M17.5 12l1.1 2.4L21 15.5l-2.4 1.1L17.5 19l-1.1-2.4L14 15.5l2.4-1.1L17.5 12z" />
-</svg>
+![RAG](https://img.shields.io/badge/Image%20RAG-F5A327?style=flat&logo=opencv&logoColor=white)
 
 ---
 
