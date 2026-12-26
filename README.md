@@ -55,7 +55,7 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 ### Specialties
 ![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat&logo=google&logoColor=white)
 ![Image Processing](https://img.shields.io/badge/Image%20Processing-9C27B0?style=flat&logo=opencv&logoColor=white)
-![RAG](https://img.shields.io/badge/Image%20RAG-F5A327?style=flat&logo=opencv&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-F5A327?style=flat&logo=document&logoColor=white)
 
 ---
 
