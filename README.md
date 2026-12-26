@@ -56,7 +56,10 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 ![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat&logo=google&logoColor=white)
 ![Image Processing](https://img.shields.io/badge/Image%20Processing-9C27B0?style=flat&logo=opencv&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-9C27B0?style=flat&logo=openai&logoColor=white)
-
+![RAG](https://img.shields.io/badge/RAG-9C27B0?style=flat&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-9C27B0?style=flat&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-9C27B0?style=flat&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-9C27B0?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDE0LjkgOS4xTDIyIDEyTDE0LjkgMTQuOUwxMiAyMkw5LjEgMTQuOUwyIDEyTDkuMSA5LjFMMTIgMloiLz48L3N2Zz4%3D)
 ---
 
 ## ⭐ Featured Project: ResumeCraft
