@@ -24,7 +24,7 @@ Senior Full Stack Engineer with **5+ years** of proven expertise building produc
 
 **Specializations:**
 - Full-stack development with React, React Native, and Spring Boot
-- AI/OCR integration and image processing
+- AI/OCR integration and image processing && RAG
 - Fintech and banking systems
 - Cloud deployment and DevOps
 
